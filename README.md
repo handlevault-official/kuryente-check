@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Ilagay ito kapag nasa ./assets na ang larawan:
+-->. Ilagay ito kapag nasa ./assets na ang larawan:
 <img src="./assets/glitch-light.png" alt="Cartoon illustration of a flickering light in a living room" width="600" />
 -->
 
