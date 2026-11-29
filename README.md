@@ -12,7 +12,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![No Install](https://img.shields.io/badge/setup-zero%20install-brightgreen)
 
-[🌐 Open the App](https://handlevault-official.github.io/KuryenteCheck/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
+[🌐 Open the App](https://handlevault-official.github.io/kuryente-check/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
 </div>
 
