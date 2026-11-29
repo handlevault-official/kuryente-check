@@ -1,10 +1,10 @@
 <div align="center">
 
+# ⚡ Kuryente Check
+
 -->. Ilagay ito kapag nasa ./assets na ang larawan:
 <img src="./assets/glitch-light.png" alt="Cartoon illustration of a flickering light in a living room" width="600" />
 -->
-
-# ⚡ Kuryente Check
 
 **Fast, lightweight, and zero install—check power/electricity right in your browser.**
 
