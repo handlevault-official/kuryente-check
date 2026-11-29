@@ -3,7 +3,6 @@
 # ⚡ Kuryente Check
 
 <img src="./assets/glitch-light.png" alt="Cartoon illustration of a flickering light in a living room" width="600" />
--->
 
 **Fast, lightweight, and zero install—check power/electricity right in your browser.**
 
