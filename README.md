@@ -32,7 +32,7 @@ Part of **HandleVault Digital**.
 
 Open the live app:
 
-👉 **https://handlevault-official.github.io/KuryenteCheck/**
+👉 **https://handlevault-official.github.io/kuryente-check/**
 
 ## 🛠️ Tech Stack
 
