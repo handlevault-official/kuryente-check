@@ -1,8 +1,13 @@
 <div align="center">
 
-# ⚡ Kuryente Check
-
 <img src="./assets/glitch-light.png" alt="Cartoon illustration of a flickering light in a living room" width="600" />
+
+<details>
+<summary></summary>
+
+<br />
+
+# ⚡ Kuryente Check
 
 **Fast, lightweight, and zero install—check power/electricity right in your browser.**
 
@@ -12,36 +17,36 @@
 
 [🌐 Open the App](https://handlevault-official.github.io/kuryente-check/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
-</div>
-
 ---
 
-## 📖 About
+<div align="left">
+
+### 📖 About
 
 **Kuryente Check** is a fast and lightweight web-based tool for checking power/electricity directly in your browser. No heavy setup, no installation. Just open it and use it.
 
 Part of **HandleVault Digital**.
 
-## ✨ Highlights
+### ✨ Highlights
 
 - ⚡ **Fast**: loads quickly and runs right in the browser
 - 🪶 **Lightweight**: no heavy dependencies or complicated setup
 - 🚫 **Zero install**: nothing to download
 
-## 🚀 Getting Started
+### 🚀 Getting Started
 
 Open the live app:
 
 👉 **https://handlevault-official.github.io/kuryente-check/**
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 | Technology | Role |
 | --- | --- |
 | HTML | Structure and layout |
 | TypeScript | App logic |
 
-## ☕ Support
+### ☕ Support
 
 If you find Kuryente Check useful, you can support the project on Ko-fi:
 
@@ -49,14 +54,16 @@ If you find Kuryente Check useful, you can support the project on Ko-fi:
 
 Every bit of support helps HandleVault Digital keep building simple, useful tools.
 
-## 📄 Ownership
+### 📄 Ownership
 
 © HandleVault Digital. All rights reserved.
 
+</div>
+
 ---
 
-<div align="center">
-
 Made with ⚡ by **HandleVault Digital**
+
+</details>
 
 </div>
